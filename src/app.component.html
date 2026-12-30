@@ -1,9 +1,12 @@
+
 <header class="site-header">
   <nav class="nav container" aria-label="Main navigation">
     <a class="brand" href="#home" (click)="closeMenu()">madhan<span>.dev</span></a>
+
     <button class="menu-toggle" type="button" aria-label="Toggle navigation" [attr.aria-expanded]="menuOpen" (click)="menuOpen = !menuOpen">
       <span></span><span></span><span></span>
     </button>
+
     <div class="nav-links" [class.open]="menuOpen">
       <a href="#about" (click)="closeMenu()">About</a>
       <a href="#skills" (click)="closeMenu()">Skills</a>
@@ -24,10 +27,12 @@
         I’m a frontend developer with <strong>5 years of experience</strong> creating responsive,
         user-friendly web applications and enterprise workflows.
       </p>
+
       <div class="hero-actions">
         <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
         <a class="button button-ghost" href="#contact">Get in touch</a>
       </div>
+
       <div class="hero-meta">
         <div><strong>5+</strong><span>Years experience</span></div>
         <div><strong>Angular</strong><span>Core expertise</span></div>
@@ -38,6 +43,7 @@
     <div class="hero-visual" aria-label="Profile photo placeholder">
       <div class="orbit orbit-one"></div>
       <div class="orbit orbit-two"></div>
+
       <div class="profile-card">
         <div class="profile-placeholder">
           <span class="profile-initials">M</span>
@@ -48,16 +54,25 @@
           <span class="sparkle">✦</span>
         </div>
       </div>
+
       <div class="float-chip chip-angular"><span class="chip-icon">A</span> Angular</div>
-      <div class="float-chip chip-code"><span>{ }</span> Clean code</div>
+      <div class="float-chip chip-code"><span>&#123; &#125;</span> Clean code</div>
       <div class="visual-glow"></div>
     </div>
   </section>
 
   <section class="ticker" aria-label="Technology areas">
     <div class="ticker-track">
-      <span>ANGULAR</span><i>✳</i><span>TYPESCRIPT</span><i>✳</i><span>JAVASCRIPT</span><i>✳</i><span>RESPONSIVE UI</span><i>✳</i><span>API INTEGRATION</span><i>✳</i>
-      <span>ANGULAR</span><i>✳</i><span>TYPESCRIPT</span><i>✳</i><span>JAVASCRIPT</span><i>✳</i><span>RESPONSIVE UI</span><i>✳</i><span>API INTEGRATION</span><i>✳</i>
+      <span>ANGULAR</span><i>✳</i>
+      <span>TYPESCRIPT</span><i>✳</i>
+      <span>JAVASCRIPT</span><i>✳</i>
+      <span>RESPONSIVE UI</span><i>✳</i>
+      <span>API INTEGRATION</span><i>✳</i>
+      <span>ANGULAR</span><i>✳</i>
+      <span>TYPESCRIPT</span><i>✳</i>
+      <span>JAVASCRIPT</span><i>✳</i>
+      <span>RESPONSIVE UI</span><i>✳</i>
+      <span>API INTEGRATION</span><i>✳</i>
     </div>
   </section>
 
@@ -66,15 +81,28 @@
       <p class="eyebrow">01 / ABOUT</p>
       <h2>Turning ideas into <span class="accent">usable experiences.</span></h2>
     </div>
+
     <div class="about-grid">
-      <p class="about-lead">I enjoy solving frontend challenges and turning complex requirements into clear, reliable interfaces.</p>
+      <p class="about-lead">
+        I enjoy solving frontend challenges and turning complex requirements into clear, reliable interfaces.
+      </p>
+
       <div class="about-details">
-        <p>My experience includes building enterprise web application screens, reusable components, form validations, data tables and API-driven workflows. I focus on clean implementation, responsive layouts and practical user experiences.</p>
-        <p>I work closely with cross-functional teams to understand requirements, troubleshoot issues and deliver dependable UI features.</p>
+        <p>
+          My experience includes building enterprise web application screens, reusable components,
+          form validations, data tables and API-driven workflows. I focus on clean implementation,
+          responsive layouts and practical user experiences.
+        </p>
+
+        <p>
+          I work closely with cross-functional teams to understand requirements, troubleshoot issues
+          and deliver dependable UI features.
+        </p>
+
         <div class="highlight-list">
- <div *ngFor="let item of highlights">
-  <span>✓</span>{{ item }}
-</div>
+          <div *ngFor="let item of highlights">
+            <span>✓</span>{{ item }}
+          </div>
         </div>
       </div>
     </div>
@@ -85,12 +113,22 @@
       <div class="section-heading">
         <p class="eyebrow">02 / TOOLKIT</p>
         <h2>Skills I bring <span class="accent">to the table.</span></h2>
-        <p class="section-subtitle">Technologies and tools I use to build maintainable frontend applications.</p>
+        <p class="section-subtitle">
+          Technologies and tools I use to build maintainable frontend applications.
+        </p>
       </div>
+
       <div class="skills-grid">
         <article class="skill-card" *ngFor="let skill of skills">
-          <div class="skill-mark">{{ skill.name === 'Angular' ? 'A' : skill.name === 'TypeScript' ? 'TS' : skill.name === 'JavaScript' ? 'JS' : skill.name === 'REST APIs' ? '{ }' : '✳' }}</div>
-          <div><h3>{{ skill.name }}</h3><p>{{ skill.level }}</p></div>
+          <div class="skill-mark">
+            {{ skill.name === 'Angular' ? 'A' : skill.name === 'TypeScript' ? 'TS' : skill.name === 'JavaScript' ? 'JS' : skill.name === 'REST APIs' ? '&#123; &#125;' : '✳' }}
+          </div>
+
+          <div>
+            <h3>{{ skill.name }}</h3>
+            <p>{{ skill.level }}</p>
+          </div>
+
           <span class="skill-arrow">↗</span>
         </article>
       </div>
@@ -99,18 +137,31 @@
 
   <section class="section container" id="projects">
     <div class="section-heading project-heading">
-      <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with <span class="accent">purpose.</span></h2></div>
-      <p class="section-subtitle">A selection of enterprise application areas I have contributed to. Project names and descriptions can be refined to match your actual work and permissions.</p>
+      <div>
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Projects with <span class="accent">purpose.</span></h2>
+      </div>
+
+      <p class="section-subtitle">
+        A selection of enterprise application areas I have contributed to.
+        Project names and descriptions can be refined to match your actual work and permissions.
+      </p>
     </div>
+
     <div class="projects-list">
       <article class="project-card" *ngFor="let project of projects">
         <div class="project-number">{{ project.number }}</div>
+
         <div class="project-content">
           <p class="project-category">{{ project.category }}</p>
           <h3>{{ project.title }}</h3>
           <p class="project-description">{{ project.description }}</p>
-          <div class="tag-list"><span *ngFor="let tag of project.stack">{{ tag }}</span></div>
+
+          <div class="tag-list">
+            <span *ngFor="let tag of project.stack">{{ tag }}</span>
+          </div>
         </div>
+
         <div class="project-symbol" aria-hidden="true">{{ project.icon }}</div>
       </article>
     </div>
@@ -118,8 +169,15 @@
 
   <section class="experience-band">
     <div class="container experience-inner">
-      <div><p class="eyebrow">THE EXPERIENCE</p><h2>5 years of learning.<br><span class="accent">A mindset of building.</span></h2></div>
-      <p>From pixel-level UI improvements to end-to-end frontend workflows, I bring a practical approach to building web applications that people can use with confidence.</p>
+      <div>
+        <p class="eyebrow">THE EXPERIENCE</p>
+        <h2>5 years of learning.<br><span class="accent">A mindset of building.</span></h2>
+      </div>
+
+      <p>
+        From pixel-level UI improvements to end-to-end frontend workflows,
+        I bring a practical approach to building web applications that people can use with confidence.
+      </p>
     </div>
   </section>
 
@@ -128,11 +186,14 @@
       <p class="eyebrow">04 / CONTACT</p>
       <h2>Have a project or opportunity in mind<span class="accent">?</span></h2>
       <p>I'm happy to connect and discuss frontend development opportunities.</p>
+
       <div class="contact-actions">
-        <!-- Replace the placeholder email address before publishing. -->
-        <a class="button button-primary" href="mailto:your.email@example.com">Email me <span>↗</span></a>
+        <a class="button button-primary" href="mailto:your.email@example.com">
+          Email me <span>↗</span>
+        </a>
         <span class="contact-placeholder">Add your email, LinkedIn and GitHub links here.</span>
       </div>
+
       <div class="social-links">
         <a href="#contact" aria-label="LinkedIn link to be added">LinkedIn <span>↗</span></a>
         <a href="#contact" aria-label="GitHub link to be added">GitHub <span>↗</span></a>
@@ -143,5 +204,8 @@
 </main>
 
 <footer class="footer">
-  <div class="container footer-inner"><a class="brand" href="#home">madhan<span>.dev</span></a><p>Designed & built with Angular · © 2026 Madhan</p></div>
+  <div class="container footer-inner">
+    <a class="brand" href="#home">madhan<span>.dev</span></a>
+    <p>Designed &amp; built with Angular · © 2026 Madhan</p>
+  </div>
 </footer>
