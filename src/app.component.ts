@@ -25,35 +25,33 @@ export class AppComponent {
     { name: 'JavaScript', level: 'ES6+' },
     { name: 'HTML5 & CSS3', level: 'Responsive UI' },
     { name: 'Bootstrap', level: 'Layout & components' },
-    { name: 'PrimeNG', level: 'UI components' },
-    { name: 'REST APIs', level: 'API integration' },
-    { name: 'Git', level: 'Version control' }
+    { name: 'REST APIs', level: 'API integration' }
   ];
 
   readonly projects: Project[] = [
     {
       number: '01',
-      category: 'PERFORMANCE MANAGEMENT',
-      title: 'Performance Management System',
-      description: 'Employee and manager workflows, Performance Improvement Plan screens, configuration pages, form validations, search, pagination and API integrations.',
-      stack: ['Angular', 'TypeScript', 'PrimeNG', 'REST APIs'],
-      icon: '↗'
+      category: 'Enterprise Appliaction Development',
+      title: 'Global Workforce Time & Attendance Management System',
+      description: 'A centralized employee management management platform designed to streamline HR operations, including employee profile,attendance tracking, leave management,approval workflows, and reporting.Developed responsive and reusable UI components using Angular and intergrated REST APIs to deliver effecient and user-friendly business workflows.',
+      stack: ['Angular', 'TypeScript', 'REST APIs','HTML5','CSS3','Bootstrap'],
+      icon: '◷'
     },
     {
       number: '02',
-      category: 'TRAVEL MANAGEMENT',
-      title: 'Travel Management Application',
-      description: 'Travel request and approval flows, visa information, booking details, document uploads, dynamic forms and response handling.',
-      stack: ['Angular', 'TypeScript', 'HTML', 'CSS'],
-      icon: '✈'
+      category: 'Banking & Financial Solutions',
+      title: 'Enterprise Finance Management Platform',
+      description: 'Developed and maintained a responsive enterprise financial management platform designed to streamline business operations, financial data monitoring, dashboards, and reporting activities. Built interactive UI screens, reusable Angular components, and integrated REST APIs to provide efficient data access, improved usability, and a consistent user experience across devices.',
+      stack: ['Angular', 'TypeScript', 'REST APIs','HTML5','CSS3','Bootstrap'],
+      icon: '₹'
     },
     {
       number: '03',
-      category: 'ERP & PROCUREMENT',
-      title: 'ERP & Procurement Application',
-      description: 'Purchase order screens, data tables, form validations, custom UI components, upload workflows and Odoo interface enhancements.',
-      stack: ['Odoo', 'JavaScript', 'XML', 'HTML/CSS'],
-      icon: '▦'
+      category: 'Business Process Automation',
+      title: 'Workflow Automation System',
+      description: 'Developed and enhanced an enterprise workflow automation system to streamline business processes, minimize manual tasks, and improve operational efficiency. Built interactive Angular-based modules for workflow creation, task management, approval tracking, and status monitoring. Integrated REST APIs, implemented dynamic forms and validations, and developed responsive UI components to deliver a consistent and user-friendly experience.',
+      stack: ['Angular', 'TypeScript', 'REST APIs','HTML5','CSS3','Bootstrap'],
+      icon: '⚙'
     }
   ];
 
